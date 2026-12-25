@@ -16,6 +16,11 @@ jobs:
     steps:
       - name: Recuperer le code
         uses: actions/checkout@v4
+        
+      - name: Message de bienvenue et liste des fichiers
+        run: |
+          echo "Bienvenue dans le pipeline CI"
+          ls -la  
 
       - name: Installer Python
         uses: actions/setup-python@v5
